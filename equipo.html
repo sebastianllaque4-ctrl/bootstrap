@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipo - Un día Maldito</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #121212; color: white; padding-top: 70px; }
+    .seccion { padding: 60px 20px; }
+    .contenido { background-color: #2b2b2b; padding: 30px; border-radius: 8px; }
+    
+    .miembro-card {
+      background-color: #3a3a3a;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      height: 100%;
+      transition: transform 0.3s ease;
+    }
+    .miembro-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .foto-carnet {
+      width: 180px;
+      height: 220px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 8px;
+      border: 4px solid #444;
+      margin-bottom: 15px;
+    }
+    
+    .nombre {
+      font-size: 1.25rem;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    .rol {
+      color: #aaa;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🎮 Un Dia Maldito</a>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">← Volver al Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="tematica.html">Temática</a></li>
+        <li class="nav-item"><a class="nav-link" href="proceso.html">Proceso</a></li>
+        <li class="nav-item"><a class="nav-link active" href="equipo.html">Equipo</a></li>
+        <li class="nav-item"><a class="nav-link" href="jugar.html">¡Jugar!</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="seccion">
+    <div class="container">
+      <h2 class="mb-4 text-center">👥 Integrantes del Equipo</h2>
+      <div class="contenido">
+        <h4 class="text-center mb-5">Quiénes somos</h4>
+
+        <div class="row g-4 justify-content-center">
+          
+          <!-- Integrante 1 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="miembro-card">
+              <img src="img/equipo/sebastian.png" alt="Foto de Integrante 1" class="foto-carnet">
+              <h5 class="nombre">Llaque Blanco Sebastian</h5>
+            </div>
+          </div>
+
+          <!-- Integrante 2 -->
+          <div class="col-md-4 col-sm-6">
+            <div class="miembro-card">
+              <img src="img/equipo/German.jpeg" alt="Foto de Integrante 2" class="foto-carnet">
+              <h5 class="nombre">Niklas Rocha Germán</h5>
+            </div>
+          </div>
+          </div>
+          
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="index.html" class="btn btn-secondary">← Volver a la página principal</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-center py-3">
+    <p>Trabajo Final · Cátedra-3 PMIW (UNLP) · Llaque Blanco Sebastian & Niklas Rocha Germán · Programación para medios interactivos orientada a las tecnologías web . 2026</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
